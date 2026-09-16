@@ -93,10 +93,15 @@ async def resumer(requete: Request):
         #   ("delta", "un morceau de texte")        -> a renvoyer via fragment()
         #   ("usage", {"entree": .., "sortie": ..}) -> a garder pour la fin
 
-        async def streamer(messages):
-            yield
+        async for genre, valeur in streamer(messages):
+            if genre == "delta":
+                yield fragment(valeur)
+            elif genre == "usage":
+                usage = valeur
+            else:
+                raise ValueError(f"genre inconnu : {genre}")
 
-        raise NotImplementedError("TODO 3 et 4 : boucler sur streamer()")
+        #raise NotImplementedError("TODO 3 et 4 : boucler sur streamer()")
         # =============================================================
         # TODO 5 : cloturer le flux avec l'evenement done et l'usage
         # =============================================================
