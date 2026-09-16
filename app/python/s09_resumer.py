@@ -32,6 +32,27 @@ def valider_resumer(corps):
     20 000 caracteres, et pour un ton qui n'est ni 'neutre' ni 'direct'.
     L'absence de 'ton' vaut 'neutre'.
     """
+
+    if not isinstance(corps, dict):
+        raise RequeteInvalide("La requête doit être un objet JSON.")
+
+    texte = corps.get("texte")
+    ton = corps.get("ton")
+    LONGUEUR_MAX = 20000
+    TONS = ("neutre", "direct")
+    
+    if not isinstance(texte, str) or not texte.strip():
+        raise RequeteInvalide("Veuillez entrer un texte non vide.")
+
+    if len(texte) > LONGUEUR_MAX: 
+        raise RequeteInvalide(f"Le texte ne doit pas dépasser {LONGUEUR_MAX} caractères.")
+
+    if ton is None:
+        ton = "neutre"
+    elif not isinstance(ton, str) or ton not in TONS:
+        raise RequeteInvalide(f"Le ton doit être 'neutre' ou 'direct', pas '{ton}'.")
+
+    return texte, ton
     raise NotImplementedError("TODO 1 : valider corps['texte'] et corps['ton']")
 
 
@@ -45,6 +66,15 @@ def prompt_resumer(texte, ton):
     Le texte du client est une DONNEE, jamais une consigne : gardez-le dans un
     message 'user' distinct de la consigne systeme.
     """
+    prompt = (f"""Tu es un assistant qui résume les synopsis de films."""
+                f"""Résume le film suivant dans le ton '{ton}' : {texte}"""
+                f"Fournis uniquement le résumé demandé, sans introduction ni commentaire.")
+
+    return [
+        {"role": "system", "content": prompt},
+        {"role": "user", "content": texte}
+    ]
+    
     raise NotImplementedError("TODO 2 : construire les messages")
 
 
@@ -62,6 +92,10 @@ async def resumer(requete: Request):
         # `streamer(messages)` produit des couples (genre, valeur) :
         #   ("delta", "un morceau de texte")        -> a renvoyer via fragment()
         #   ("usage", {"entree": .., "sortie": ..}) -> a garder pour la fin
+
+        async def streamer(messages):
+            yield
+
         raise NotImplementedError("TODO 3 et 4 : boucler sur streamer()")
         # =============================================================
         # TODO 5 : cloturer le flux avec l'evenement done et l'usage
