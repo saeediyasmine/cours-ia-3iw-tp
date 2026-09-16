@@ -110,3 +110,6 @@ async def resumer(requete: Request):
     # flux_ou_503 consomme le premier evenement avant de repondre : c'est ce qui
     # permet de renvoyer un vrai 503 quand le modele ne repond pas.
     return await flux_ou_503(flux())
+
+
+#bonus
