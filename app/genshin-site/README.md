@@ -34,7 +34,3 @@ tools/                script de génération des données
 ## Mettre à jour les données
 
 `npm install` puis `npm run data`. Le script lit la base `genshin-db`, ajoute les builds de `builds.json` et réécrit `src/data/data.js`.
-
-## Intégrer le LLM
-
-Écris ton code dans `src/js/services/llm.js` (appel au LLM) et `src/js/sections/assistant.js` (interface de chat).
