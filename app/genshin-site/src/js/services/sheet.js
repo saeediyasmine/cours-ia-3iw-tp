@@ -8,10 +8,10 @@ const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").
 const norm = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
 // Essaie chaque image de la liste jusqu'à en trouver une qui charge
-const img = (list = [], cls = "") => list.length
+const img = (list = [], cls = "") => list.length && list[0]
   ? `<img class="${cls}" src="${esc(list[0])}" alt="" loading="lazy" referrerpolicy="no-referrer" data-alt='${esc(JSON.stringify(list.slice(1)))}'
-       onerror="const a=JSON.parse(this.dataset.alt||'[]');if(a.length){this.dataset.alt=JSON.stringify(a.slice(1));this.src=a[0]}else{this.style.visibility='hidden'}">`
-  : "";
+       onerror="const a=JSON.parse(this.dataset.alt||'[]');if(a.length){this.dataset.alt=JSON.stringify(a.slice(1));this.src=a[0]}else{this.style.display='none'}">`
+  : `<div class="${cls} sheet__img-fallback" style="background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-size: 12px; color: #888;">Pas d'image</div>`;
 
 // "Compétence, Ultime, Attaque normale" -> [{rang, nom}] avec le nom réel de l'aptitude
 function talentOrder(p) {
