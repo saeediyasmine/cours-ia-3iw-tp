@@ -1,0 +1,32 @@
+/* SECTIONS : styles propres à chaque bloc de la page. */
+
+/* ----- Accueil ----- */
+.hero { position: relative; isolation: isolate; overflow: hidden; min-height: 560px; display: grid; align-items: center; border-bottom: 1px solid var(--line); }
+.hero__art { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(18, 20, 27, .85), rgba(18, 20, 27, .2) 65%), linear-gradient(transparent 60%, var(--bg)); }
+.hero__inner { padding-block: 5rem 4rem; }
+.hero__eyebrow { margin-bottom: .8rem; color: var(--gold); font-weight: 700; letter-spacing: .28em; text-transform: uppercase; font-size: .82rem; }
+.hero__title { max-width: 14ch; font-size: clamp(2.6rem, 7vw, 5rem); text-shadow: 0 4px 30px rgba(0, 0, 0, .6); }
+.hero__lead { max-width: 52ch; margin: 1.2rem 0 1.8rem; color: #cfd3df; font-size: 1.1rem; }
+.hero__elements { display: flex; flex-wrap: wrap; gap: .7rem; }
+.element-chip { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem 1.1rem .5rem .55rem; border: 1px solid color-mix(in srgb, var(--el) 70%, transparent); border-radius: 999px; background: rgba(18, 20, 27, .6); backdrop-filter: blur(6px); color: #fff; font-weight: 700; transition: all .2s; }
+.element-chip .icon { width: 30px; height: 30px; padding: 6px; border-radius: 50%; background: var(--el); box-shadow: 0 0 14px var(--el); }
+.element-chip:hover { transform: translateY(-3px); background: color-mix(in srgb, var(--el) 28%, rgba(18, 20, 27, .8)); box-shadow: 0 8px 24px color-mix(in srgb, var(--el) 40%, transparent); }
+.hero__stats { display: flex; flex-wrap: wrap; gap: 2.5rem; margin: 2.5rem 0 0; padding: 0; list-style: none; }
+.hero__stats strong { display: block; font: 2rem var(--font-title); color: var(--gold-hi); }
+.hero__stats span { color: var(--muted); font-size: .9rem; }
+
+/* ----- Barres de filtres ----- */
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-bottom: 1.5rem; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: rgba(38, 42, 56, .55); }
+.toolbar .field[type="search"] { flex: 1 1 220px; max-width: 320px; }
+.toolbar__chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.toolbar__count { margin-left: auto; color: var(--muted); font-size: .92rem; }
+
+/* ----- Grilles ----- */
+.grid { display: grid; gap: 1rem; }
+.grid--tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.grid--entries { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
+@media (max-width: 520px) { .grid--entries { grid-template-columns: 1fr; } .grid--tiles { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); } }
+
+/* ----- Zone réservée à l'assistant LLM ----- */
+.assistant { min-height: 220px; display: grid; place-items: center; padding: 2rem; text-align: center; color: var(--muted); border: 2px dashed var(--line); border-radius: var(--radius-l); background: rgba(38, 42, 56, .4); }

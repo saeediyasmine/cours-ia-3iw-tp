@@ -1,0 +1,26 @@
+/* TOKENS : toutes les valeurs de design au même endroit. On change ici, tout le site suit. */
+:root {
+  /* Surfaces (bleu nuit, comme l'interface du jeu) */
+  --bg: #12141b; --bg-soft: #1a1d27; --panel: #262a38; --panel-hi: #313648; --line: #434a5f;
+  /* Texte et accents : crème et or de l'interface de Genshin */
+  --text: #e8e3d7; --muted: #9ba2b5; --cream: #ece5d8; --ink: #3b4255;
+  --gold: #d3bc8e; --gold-hi: #f0dba8;
+  /* Dégradés de rareté (1 à 5 étoiles) */
+  --r5-bg: linear-gradient(165deg, #6b4423, #b97e33 55%, #e2b668);
+  --r4-bg: linear-gradient(165deg, #44345f, #8460ab 55%, #b898dc);
+  --r3-bg: linear-gradient(165deg, #2f4d6e, #5a8fba 55%, #8cbbe0);
+  --r2-bg: linear-gradient(165deg, #2d5446, #4f8a6f 55%, #86bf9f);
+  --r1-bg: linear-gradient(165deg, #4a4f5c, #767c8c 55%, #a4a9b6);
+  /* Mise en forme */
+  --radius-s: 8px; --radius-m: 14px; --radius-l: 22px;
+  --shadow: 0 12px 30px rgba(0, 0, 0, .4);
+  --font-title: "Marcellus", Georgia, serif;
+  --font-body: "Nunito Sans", system-ui, sans-serif;
+  --header-h: 64px; --container: 1240px;
+}
+/* Couleur de chaque élément : on applique la classe sur une carte, --el est ensuite disponible */
+.el-pyro { --el: #ef6a3c; } .el-hydro { --el: #3d8df0; } .el-anemo { --el: #3fd0b0; } .el-electro { --el: #a66bf0; }
+.el-dendro { --el: #8bc53f; } .el-cryo { --el: #7fd6f0; } .el-geo { --el: #e8b64a; }
+/* Couleur de fond et d'accent selon la rareté */
+.r5 { --rbg: var(--r5-bg); --rc: #d9a24a; } .r4 { --rbg: var(--r4-bg); --rc: #9b72c4; }
+.r3 { --rbg: var(--r3-bg); --rc: #6aa0c8; } .r2 { --rbg: var(--r2-bg); --rc: #5f9c7f; } .r1 { --rbg: var(--r1-bg); --rc: #8a90a0; }

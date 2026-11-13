@@ -1,0 +1,96 @@
+/* COMPOSANTS : briques réutilisables (boutons, champs, cartes, fenêtre). */
+
+/* ----- Champs et boutons ----- */
+.field { height: 42px; padding: 0 .9rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--panel); color: var(--text); transition: border-color .2s, box-shadow .2s; }
+.field:hover { border-color: #5b6480; }
+.field:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(211, 188, 142, .18); }
+select.field { appearance: none; padding-right: 2.2rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23d3bc8e' stroke-width='2'%3E%3Cpath d='m1 1 5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .9rem center; }
+select.field option { background: var(--panel); }
+.chip { display: inline-flex; align-items: center; gap: .4rem; height: 38px; padding: 0 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 600; transition: all .2s; }
+.chip:hover { border-color: var(--gold); color: var(--gold-hi); }
+.chip[aria-pressed="true"] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.chip .icon { width: 16px; height: 16px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: .6rem 1.4rem; border: 0; border-radius: 999px; background: var(--cream); color: var(--ink); font-weight: 700; transition: background .2s, transform .2s; }
+.btn:hover { background: var(--gold-hi); transform: translateY(-1px); }
+
+/* ----- Tuile : carte "inventaire" des personnages (dégradé de rareté + bandeau crème) ----- */
+.tile { display: flex; flex-direction: column; padding: 0; overflow: hidden; border: 2px solid transparent; border-radius: var(--radius-m); background: var(--cream); color: var(--ink); text-align: center; box-shadow: 0 4px 14px rgba(0, 0, 0, .3); transition: transform .2s, box-shadow .2s, border-color .2s; animation: rise .4s ease both; }
+.tile:hover, .tile:focus-visible { transform: translateY(-5px); border-color: var(--gold-hi); box-shadow: 0 16px 32px rgba(0, 0, 0, .5), 0 0 0 1px var(--gold); }
+.tile__art { position: relative; display: block; aspect-ratio: 1 / 1.08; background: var(--rbg); overflow: hidden; }
+.tile__art::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, rgba(0, 0, 0, .35)); pointer-events: none; }
+.tile__art img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+.tile:hover .tile__art img { transform: scale(1.06); }
+.tile__initial { position: absolute; inset: 0; display: grid; place-items: center; font: 3.2rem var(--font-title); color: rgba(255, 255, 255, .55); }
+.tile__element { position: absolute; top: 8px; left: 8px; z-index: 2; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--el); color: #fff; box-shadow: 0 0 0 2px rgba(255, 255, 255, .85), 0 0 14px var(--el); }
+.tile__stars { position: absolute; z-index: 2; bottom: 6px; left: 0; right: 0; color: #ffd86b; font-size: .85rem; letter-spacing: 1px; text-shadow: 0 1px 3px rgba(0, 0, 0, .7); }
+.tile__name { padding: .6rem .5rem; font-weight: 700; line-height: 1.25; }
+
+/* ----- Entrée : carte détaillée (armes, artefacts, ressources) ----- */
+.entry { display: grid; grid-template-columns: 88px 1fr; gap: 1rem; padding: 1rem; background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--rc, var(--gold)); border-radius: var(--radius-m); transition: border-color .2s, transform .2s, background .2s; animation: rise .4s ease both; }
+.entry:hover { transform: translateY(-3px); background: var(--panel-hi); border-color: var(--rc, var(--gold)); }
+.entry__art { position: relative; display: grid; place-items: center; width: 88px; height: 88px; overflow: hidden; border-radius: 12px; background: var(--rbg, var(--panel-hi)); color: rgba(255, 255, 255, .65); }
+.entry__art img { position: absolute; inset: 0; width: 100%; height: 100%; padding: 6px; object-fit: contain; }
+.entry__title { font-size: 1.15rem; margin-bottom: .25rem; }
+.entry__meta { display: flex; flex-wrap: wrap; gap: .15rem .6rem; margin: 0 0 .5rem; padding: 0; list-style: none; color: var(--muted); font-size: .88rem; }
+.entry__meta li + li::before { content: "\2022"; margin-right: .6rem; color: var(--line); }
+.entry__text { margin: 0 0 .4rem; font-size: .92rem; color: #cfcabd; }
+.entry__text strong { color: var(--gold); }
+.entry__pieces { color: var(--muted); font-size: .82rem; }
+.stars { color: #ffd86b; letter-spacing: 1px; }
+
+/* ----- Étiquette d'élément ----- */
+.badge { display: inline-flex; align-items: center; gap: .35rem; padding: .1rem .7rem .1rem .3rem; border-radius: 999px; background: color-mix(in srgb, var(--el) 22%, transparent); border: 1px solid var(--el); color: #fff; font-size: .85rem; font-weight: 700; }
+.badge .icon { width: 20px; height: 20px; padding: 3px; border-radius: 50%; background: var(--el); }
+
+/* ----- Fenêtre de détail (<dialog>) ----- */
+.modal { width: min(940px, 94vw); max-height: 90vh; padding: 0; overflow: hidden; border: 1px solid var(--gold); border-radius: var(--radius-l); background: var(--bg-soft); color: var(--text); box-shadow: var(--shadow), 0 0 60px rgba(211, 188, 142, .12); }
+.modal::backdrop { background: rgba(5, 7, 12, .75); backdrop-filter: blur(5px); }
+.modal[open] { animation: pop .28s ease both; }
+.modal__scroll { max-height: 90vh; overflow-y: auto; }
+.modal__close { position: absolute; top: 14px; right: 14px; z-index: 3; display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 50%; background: rgba(18, 20, 27, .8); color: var(--cream); font-size: 1.2rem; transition: all .2s; }
+.modal__close:hover { background: var(--gold); color: var(--ink); border-color: var(--gold); }
+.modal__hero { display: grid; grid-template-columns: 190px 1fr; gap: 1.75rem; align-items: center; padding: 1.75rem; background: radial-gradient(500px 260px at 15% 40%, color-mix(in srgb, var(--el) 38%, transparent), transparent 70%), linear-gradient(120deg, #1d2130, var(--bg-soft)); border-bottom: 1px solid var(--line); }
+.modal__portrait { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: var(--radius-m); background: var(--rbg); box-shadow: 0 0 0 2px var(--gold), 0 12px 30px rgba(0, 0, 0, .5); }
+.modal__portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.modal__title { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+.modal__subtitle { margin: .3rem 0 .8rem; color: var(--gold); font-style: italic; }
+.modal__tags { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.modal__body { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1rem; padding: 1.5rem 1.75rem 1.75rem; }
+.panel { padding: 1.1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius-m); background: var(--panel); }
+.panel--wide { grid-column: 1 / -1; }
+.panel__title { margin-bottom: .8rem; font-size: 1.05rem; color: var(--gold); letter-spacing: .06em; text-transform: uppercase; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: .5rem 1.1rem; margin: 0; }
+.facts dt { color: var(--muted); } .facts dd { margin: 0; }
+.facts small { color: var(--muted); }
+.with-img { display: flex; align-items: center; gap: .6rem; }
+.with-img img { width: 44px; height: 44px; object-fit: contain; border-radius: 8px; background: var(--panel-hi); }
+.note { color: var(--muted); font-style: italic; }
+.empty { grid-column: 1 / -1; padding: 2.5rem 1rem; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius-m); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes pop { from { opacity: 0; transform: scale(.96); } }
+@media (max-width: 640px) {
+  .modal__hero { grid-template-columns: 110px 1fr; gap: 1rem; padding: 1.25rem; }
+  .modal__body { padding: 1rem; }
+}
+
+/* ----- Message d'erreur global ----- */
+.alert { position: fixed; inset: auto 1rem 1rem; z-index: 200; margin: 0; padding: 1rem 1.25rem; border: 1px solid var(--gold); border-radius: var(--radius-m); background: var(--bg-soft); color: var(--cream); box-shadow: var(--shadow); }
+.alert code { padding: .1rem .4rem; border-radius: 4px; background: var(--panel); color: var(--gold-hi); }
+
+/* ----- Texte tronqué + "Voir plus" ----- */
+.expandable__text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+.expandable.is-open .expandable__text { display: block; -webkit-line-clamp: unset; line-clamp: unset; }
+.expandable__text p { margin: 0 0 .4rem; }
+.link-btn { margin-top: .3rem; padding: 0; border: 0; background: none; color: var(--gold); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.link-btn:hover { color: var(--gold-hi); }
+
+/* ----- Bouton "Afficher plus" sous les grilles ----- */
+.more-wrap { display: flex; flex-direction: column; align-items: center; gap: .5rem; margin-top: 1.75rem; }
+.more-wrap small { color: var(--muted); }
+.btn--ghost { background: transparent; border: 1px solid var(--gold); color: var(--gold); }
+.btn--ghost:hover { background: var(--gold); color: var(--ink); }
+
+/* ----- Bouton retour en haut ----- */
+.to-top { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 60; display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid var(--gold); border-radius: 50%; background: rgba(18, 20, 27, .9); color: var(--gold); box-shadow: var(--shadow); backdrop-filter: blur(6px); transition: background .2s, color .2s, transform .2s; animation: pop .25s ease both; }
+.to-top:hover { background: var(--gold); color: var(--ink); transform: translateY(-3px); }

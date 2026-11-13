@@ -1,0 +1,28 @@
+/* LAYOUT : structure de la page (en-tête, sections, pied de page). */
+.container { width: min(var(--container), 100% - 2.5rem); margin-inline: auto; }
+
+/* ----- En-tête collé en haut ----- */
+.site-header { position: sticky; top: 0; z-index: 50; height: var(--header-h); background: rgba(18, 20, 27, .82); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; height: 100%; }
+.brand { display: flex; align-items: center; gap: .6rem; color: var(--cream); text-decoration: none; font: 1.35rem var(--font-title); white-space: nowrap; }
+.brand__mark { width: 26px; height: 26px; color: var(--gold); }
+.nav { display: flex; gap: .25rem; overflow-x: auto; scrollbar-width: none; }
+.nav a { position: relative; padding: .5rem .9rem; color: var(--muted); text-decoration: none; font-weight: 600; white-space: nowrap; transition: color .2s; }
+.nav a::after { content: ""; position: absolute; left: 50%; bottom: 2px; width: 0; height: 2px; background: var(--gold); transition: width .25s, left .25s; }
+.nav a:hover, .nav a[aria-current="true"] { color: var(--gold-hi); }
+.nav a:hover::after, .nav a[aria-current="true"]::after { width: 60%; left: 20%; }
+
+/* ----- Sections ----- */
+.section { padding-block: 4rem 2rem; }
+.section__head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+.section__head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); letter-spacing: .02em; }
+.section__head::before { content: ""; width: 12px; height: 12px; flex: none; background: var(--gold); transform: rotate(45deg); box-shadow: 0 0 14px rgba(211, 188, 142, .6); }
+.section__head::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--line), transparent); }
+
+/* ----- Pied de page ----- */
+.site-footer { margin-top: 5rem; padding-block: 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+
+@media (max-width: 720px) {
+  .site-header__inner { gap: .5rem; } .brand span { display: none; }
+  .section { padding-top: 3rem; }
+}

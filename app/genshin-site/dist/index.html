@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guide de fan pour Genshin Impact : personnages, builds, armes, artefacts et ressources.">
+  <meta name="theme-color" content="#12141b">
+  <title>Carnet de Teyvat | Guide Genshin Impact</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#accueil">
+        <svg class="brand__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg>
+        <span>Carnet de Teyvat</span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#personnages">Personnages</a><a href="#armes">Armes</a><a href="#artefacts">Artefacts</a>
+        <a href="#ressources">Ressources</a><a href="#assistant">Assistant</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="accueil" class="hero">
+      <img class="hero__art" src="hero.svg" alt="">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Guide de Teyvat</p>
+        <h1 class="hero__title">Builds, armes et ressources</h1>
+        <p class="hero__lead">Prépare tes personnages et farme au bon moment. Choisis un élément pour commencer.</p>
+        <div class="hero__elements" id="hero-elements" role="group" aria-label="Filtrer les personnages par élément"></div>
+        <ul class="hero__stats" id="hero-stats"></ul>
+      </div>
+    </section>
+
+    <div class="container">
+      <section id="personnages" class="section">
+        <div class="section__head"><h2>Personnages</h2></div>
+        <div class="toolbar">
+          <input id="character-search" class="field" type="search" placeholder="Chercher un personnage" aria-label="Chercher un personnage">
+          <select id="character-weapon" class="field" aria-label="Type d'arme"></select>
+          <select id="character-rarity" class="field" aria-label="Rareté"></select>
+          <select id="character-sort" class="field" aria-label="Trier par"></select>
+          <span id="character-count" class="toolbar__count" aria-live="polite"></span>
+          <div id="character-chips" class="toolbar__chips" role="group" aria-label="Filtrer par élément"></div>
+        </div>
+        <div id="character-grid" class="grid grid--tiles"></div>
+      </section>
+
+      <section id="armes" class="section">
+        <div class="section__head"><h2>Armes</h2></div>
+        <div class="toolbar">
+          <input id="weapon-search" class="field" type="search" placeholder="Chercher une arme" aria-label="Chercher une arme">
+          <select id="weapon-type" class="field" aria-label="Type d'arme"></select>
+          <select id="weapon-rarity" class="field" aria-label="Rareté"></select>
+          <span id="weapon-count" class="toolbar__count" aria-live="polite"></span>
+        </div>
+        <div id="weapon-grid" class="grid grid--entries"></div>
+      </section>
+
+      <section id="artefacts" class="section">
+        <div class="section__head"><h2>Artefacts</h2></div>
+        <div class="toolbar">
+          <input id="artifact-search" class="field" type="search" placeholder="Chercher un set" aria-label="Chercher un set d'artefacts">
+          <span id="artifact-count" class="toolbar__count" aria-live="polite"></span>
+        </div>
+        <div id="artifact-grid" class="grid grid--entries"></div>
+      </section>
+
+      <section id="ressources" class="section">
+        <div class="section__head"><h2>Ressources à farmer</h2></div>
+        <div class="toolbar">
+          <label for="resource-day">Livres de talent disponibles le :</label>
+          <select id="resource-day" class="field"></select>
+        </div>
+        <div id="resource-grid" class="grid grid--entries"></div>
+      </section>
+
+      <section id="assistant" class="section">
+        <div class="section__head"><h2>Assistant</h2></div>
+        <div id="assistant-root" class="assistant"><p>Emplacement réservé à l'assistant.</p></div>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" class="to-top" id="to-top" aria-label="Retour en haut de la page" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <dialog id="character-dialog" class="modal" aria-label="Fiche du personnage"></dialog>
+
+  <footer class="site-footer">
+    <div class="container"><p>Projet scolaire, site de fan non officiel. Genshin Impact et ses visuels appartiennent à HoYoverse. Vérifie les données sur la version actuelle du jeu.</p></div>
+  </footer>
+
+  <script src="app.js" defer></script>
+  <noscript><p class="alert">JavaScript est désactivé : le site ne peut pas afficher les données.</p></noscript>
+  <script>
+    // Filet de sécurité : si les modules n'ont pas démarré (ouverture par double-clic, mauvais dossier...), on l'explique.
+    window.addEventListener("load", () => setTimeout(() => {
+      if (document.body.dataset.ready) return;
+      const box = document.createElement("p");
+      box.className = "alert";
+      box.innerHTML = "Le site n'a pas pu charger ses données. Lance-le avec un serveur (<code>npm start</code> puis http://localhost:5500), ou ouvre <code>dist/index.html</code>. Détail de l'erreur : touche F12, onglet Console.";
+      document.body.append(box);
+    }, 800));
+  </script>
+</body>
+</html>

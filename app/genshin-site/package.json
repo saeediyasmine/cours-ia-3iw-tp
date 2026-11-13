@@ -1,0 +1,15 @@
+{
+  "name": "carnet-de-teyvat",
+  "version": "1.0.0",
+  "description": "Site de fan sur Genshin Impact (projet scolaire)",
+  "private": true,
+  "scripts": {
+    "start": "node tools/serve.js",
+    "data": "node tools/generate-data.js",
+    "build": "node tools/build.js"
+  },
+  "devDependencies": {
+    "genshin-db": "^5.2.15",
+    "esbuild": "^0.25.0"
+  }
+}

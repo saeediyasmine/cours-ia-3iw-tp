@@ -1,0 +1,856 @@
+{
+ "Aino": [
+  "Support / Sub-DPS",
+  "Favonius Sword",
+  "Scroll of the Hero of Cinder City",
+  "Sabliers Recharge, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Albedo": [
+  "Sub-DPS Géo",
+  "Cinnabar Spindle",
+  "Husk of Opulent Dreams",
+  "DÉF% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Alhaitham": [
+  "DPS principal",
+  "Light of Foliar Incision",
+  "Gilded Dreams",
+  "Maîtrise élémentaire sabliers, Coupe DGT Dendro, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Aloy": [
+  "Sub-DPS Cryo",
+  "Polar Star",
+  "Blizzard Strayer",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Alyosha": [
+  "DPS / Sub-DPS",
+  "Mistsplitter Reforged",
+  "Marechaussee Hunter",
+  "ATQ% sabliers, Coupe DGT Élémentaires, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Amber": [
+  "Support / Sub-DPS Pyro",
+  "Elegy for the End",
+  "Noblesse Oblige",
+  "Sabliers Recharge, Coupe DGT Pyro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Arataki Itto": [
+  "DPS principal Géo",
+  "Redhorn Stonethresher",
+  "Husk of Opulent Dreams",
+  "DÉF% sabliers, Coupe DGT Géo, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Arlecchino": [
+  "DPS principal Pyro",
+  "Crimson Moon's Semblance",
+  "Fragment of Harmonic Whimsy",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Baizhu": [
+  "Soigneur / bouclier Dendro",
+  "Jadefall's Splendor",
+  "Deepwood Memories",
+  "PV% sur sabliers, coupe et couronne",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Barbara": [
+  "Soigneuse Hydro",
+  "Thrilling Tales of Dragon Slayers",
+  "Ocean-Hued Clam",
+  "PV% sabliers et coupe, Couronne Bonus de soin",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Beidou": [
+  "Sub-DPS Électro",
+  "Wolf's Gravestone",
+  "Emblem of Severed Fate",
+  "Sabliers Recharge ou ATQ%, Coupe DGT Électro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Bennett": [
+  "Soigneur / buffer ATQ",
+  "Aquila Favonia",
+  "Noblesse Oblige",
+  "Sabliers Recharge, PV% coupe, Couronne Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Candace": [
+  "Support Hydro",
+  "Favonius Lance",
+  "Noblesse Oblige",
+  "Sabliers Recharge ou PV%, PV% coupe et couronne",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Charlotte": [
+  "Soigneuse Cryo",
+  "Favonius Codex",
+  "Noblesse Oblige",
+  "Sabliers Recharge, ATQ% coupe, Couronne Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Chasca": [
+  "DPS principal Anémo",
+  "Astral Vulture's Crimson Plumage",
+  "Obsidian Codex",
+  "ATQ% sabliers et coupe, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Chevreuse": [
+  "Support Surcharge",
+  "Rightful Reward",
+  "Noblesse Oblige",
+  "PV% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Chiori": [
+  "Sub-DPS Géo",
+  "Uraku Misugiri",
+  "Golden Troupe",
+  "DÉF% sabliers, Coupe DGT Géo, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Chongyun": [
+  "Sub-DPS / infusion Cryo",
+  "Wolf's Gravestone",
+  "Noblesse Oblige",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Citlali": [
+  "Support / bouclier Cryo",
+  "Starcaller's Watch",
+  "Scroll of the Hero of Cinder City",
+  "Maîtrise élémentaire sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Clorinde": [
+  "DPS principal Électro",
+  "Absolution",
+  "Fragment of Harmonic Whimsy",
+  "ATQ% sabliers, Coupe DGT Électro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Collei": [
+  "Sub-DPS / application Dendro",
+  "Elegy for the End",
+  "Deepwood Memories",
+  "Sabliers Recharge, Coupe DGT Dendro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Columbina": [
+  "Support / Sub-DPS",
+  "A Thousand Floating Dreams",
+  "Golden Troupe",
+  "Sabliers Recharge ou PV%, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Cyno": [
+  "DPS principal Électro",
+  "Staff of the Scarlet Sands",
+  "Gilded Dreams",
+  "Maîtrise élémentaire sabliers, Coupe DGT Électro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Dahlia": [
+  "Support / utilitaire",
+  "Favonius Sword",
+  "Noblesse Oblige",
+  "Sabliers Recharge, PV% coupe, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Dehya": [
+  "Support défensif / Sub-DPS",
+  "Beacon of the Reed Sea",
+  "Tenacity of the Millelith",
+  "PV% sabliers, Coupe DGT Pyro ou PV%, Couronne Crit ou PV%",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Diluc": [
+  "DPS principal",
+  "Wolf's Gravestone",
+  "Crimson Witch of Flames",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Diona": [
+  "Bouclier / soigneuse Cryo",
+  "Sacrificial Bow",
+  "Noblesse Oblige",
+  "PV% sabliers et coupe, Couronne Bonus de soin ou PV%",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Dori": [
+  "Soigneuse / batterie Électro",
+  "Favonius Greatsword",
+  "Noblesse Oblige",
+  "Sabliers Recharge, PV% coupe, Couronne Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Durin": [
+  "DPS / Sub-DPS Pyro",
+  "Primordial Jade Cutter",
+  "Crimson Witch of Flames",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Emilie": [
+  "Sub-DPS Brûlure",
+  "Lumidouce Elegy",
+  "Unfinished Reverie",
+  "ATQ% sabliers, Coupe DGT Dendro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Escoffier": [
+  "Sub-DPS / support Cryo",
+  "Symphonist of Scents",
+  "Golden Troupe",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Eula": [
+  "DPS principal",
+  "Song of Broken Pines",
+  "Pale Flame",
+  "ATQ% sabliers, Coupe DGT Physiques, Couronne Crit",
+  "Ultime, Attaque normale, Compétence"
+ ],
+ "Faruzan": [
+  "Support Anémo",
+  "Elegy for the End",
+  "Tenacity of the Millelith",
+  "Sabliers Recharge, Coupe DGT Anémo, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Fischl": [
+  "Sub-DPS Electro",
+  "Polar Star",
+  "Golden Troupe",
+  "ATQ% sabliers, Coupe DGT Electro, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Flins": [
+  "DPS / Sub-DPS",
+  "Staff of Homa",
+  "Emblem of Severed Fate",
+  "ATQ% sabliers, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Freminet": [
+  "DPS Physique / Cryo",
+  "Song of Broken Pines",
+  "Pale Flame",
+  "ATQ% sabliers, Coupe DGT Physiques, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Furina": [
+  "Support / buffer d'équipe",
+  "Splendor of Tranquil Waters",
+  "Golden Troupe",
+  "PV% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Gaming": [
+  "DPS Plongée Pyro",
+  "Fruitful Hook",
+  "Marechaussee Hunter",
+  "Maîtrise élémentaire ou ATQ%, Coupe DGT Pyro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Ganyu": [
+  "DPS principal",
+  "Amos' Bow",
+  "Blizzard Strayer",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Gorou": [
+  "Support Géo",
+  "Favonius Warbow",
+  "The Exile",
+  "Sabliers Recharge, DÉF% coupe, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Hu Tao": [
+  "DPS principal",
+  "Staff of Homa",
+  "Crimson Witch of Flames",
+  "Sabliers PV%, Coupe DGT Pyro, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Iansan": [
+  "Support / buffer ATQ",
+  "Favonius Lance",
+  "Scroll of the Hero of Cinder City",
+  "ATQ% ou Recharge sabliers, ATQ% coupe et couronne",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Ifa": [
+  "Support / soigneur Anémo",
+  "Favonius Codex",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Illuga": [
+  "Support / Sub-DPS",
+  "Favonius Lance",
+  "Noblesse Oblige",
+  "Sabliers Recharge, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Ineffa": [
+  "Sub-DPS / support Électro",
+  "Engulfing Lightning",
+  "Golden Troupe",
+  "ATQ% sabliers, Coupe DGT Électro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Jahoda": [
+  "Support / réactions",
+  "Favonius Warbow",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Jean": [
+  "Soigneuse / support Anémo",
+  "Favonius Sword",
+  "Viridescent Venerer",
+  "ATQ% ou Recharge sabliers, ATQ% coupe, Couronne Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Kachina": [
+  "Support Géo",
+  "Favonius Lance",
+  "Scroll of the Hero of Cinder City",
+  "DÉF% sabliers, Coupe DGT Géo, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Kaedehara Kazuha": [
+  "Support / regroupement",
+  "Freedom-Sworn",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Kaeya": [
+  "Sub-DPS Cryo",
+  "Mistsplitter Reforged",
+  "Emblem of Severed Fate",
+  "ATQ% ou Recharge sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Kamisato Ayaka": [
+  "DPS principal",
+  "Mistsplitter Reforged",
+  "Blizzard Strayer",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne DGT Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Kamisato Ayato": [
+  "DPS principal",
+  "Haran Geppaku Futsu",
+  "Heart of Depth",
+  "ATQ% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Kaveh": [
+  "DPS Fleurissement",
+  "Mailed Flower",
+  "Flower of Paradise Lost",
+  "Sabliers Recharge ou Maîtrise, Maîtrise coupe et couronne",
+  "Ultime, Attaque normale, Compétence"
+ ],
+ "Keqing": [
+  "DPS principal Électro",
+  "Mistsplitter Reforged",
+  "Thundering Fury",
+  "ATQ% sabliers, Coupe DGT Électro, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Kinich": [
+  "DPS principal Dendro",
+  "Fang of the Mountain King",
+  "Obsidian Codex",
+  "ATQ% sabliers, Coupe DGT Dendro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Kirara": [
+  "Bouclier Dendro",
+  "Key of Khaj-Nisut",
+  "Deepwood Memories",
+  "PV% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Klee": [
+  "DPS principal",
+  "Lost Prayer to the Sacred Winds",
+  "Crimson Witch of Flames",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Kujou Sara": [
+  "Buffer Électro",
+  "Elegy for the End",
+  "Emblem of Severed Fate",
+  "Sabliers Recharge, Coupe DGT Électro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Kuki Shinobu": [
+  "Soigneuse / Exubérance",
+  "Freedom-Sworn",
+  "Flower of Paradise Lost",
+  "Maîtrise élémentaire sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Lan Yan": [
+  "Bouclier / support Anémo",
+  "Thrilling Tales of Dragon Slayers",
+  "Viridescent Venerer",
+  "ATQ% ou Maîtrise sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Lauma": [
+  "Support / Sub-DPS Dendro",
+  "A Thousand Floating Dreams",
+  "Deepwood Memories",
+  "Maîtrise élémentaire sabliers, Coupe DGT Dendro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Layla": [
+  "Bouclier Cryo",
+  "Key of Khaj-Nisut",
+  "Tenacity of the Millelith",
+  "PV% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Linnea": [
+  "Support / Sub-DPS",
+  "Favonius Sword",
+  "Golden Troupe",
+  "ATQ% sabliers, Coupe DGT Élémentaires, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Lisa": [
+  "Sub-DPS / réduction DÉF",
+  "Kagura's Verity",
+  "Emblem of Severed Fate",
+  "Sabliers Recharge ou ATQ%, Coupe DGT Électro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Lohen": [
+  "DPS / Sub-DPS",
+  "Wolf's Gravestone",
+  "Marechaussee Hunter",
+  "ATQ% sabliers, Coupe DGT Élémentaires, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Lynette": [
+  "Support / Sub-DPS Anémo",
+  "Favonius Sword",
+  "Viridescent Venerer",
+  "Sabliers Recharge ou ATQ%, Coupe DGT Anémo, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Lyney": [
+  "DPS principal Pyro",
+  "The First Great Magic",
+  "Marechaussee Hunter",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Mavuika": [
+  "DPS principal / Sub-DPS Pyro",
+  "A Thousand Blazing Suns",
+  "Obsidian Codex",
+  "ATQ% ou Maîtrise sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Mika": [
+  "Soigneur / buffer vitesse ATQ",
+  "Favonius Lance",
+  "Noblesse Oblige",
+  "Sabliers Recharge ou PV%, PV% coupe, Couronne Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Mitya": [
+  "Support / Sub-DPS",
+  "Favonius Codex",
+  "Noblesse Oblige",
+  "Sabliers Recharge, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Mona": [
+  "Support / buffer dégâts",
+  "Thrilling Tales of Dragon Slayers",
+  "Noblesse Oblige",
+  "Sabliers Recharge, Coupe DGT Hydro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Mualani": [
+  "DPS principal Hydro",
+  "Surf's Up",
+  "Obsidian Codex",
+  "PV% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Nahida": [
+  "Sub-DPS / réactions",
+  "A Thousand Floating Dreams",
+  "Deepwood Memories",
+  "Maîtrise élémentaire sabliers et coupe, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Navia": [
+  "DPS principal Géo",
+  "Verdict",
+  "Nighttime Whispers in the Echoing Woods",
+  "ATQ% sabliers, Coupe DGT Géo, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Nefer": [
+  "DPS / Sub-DPS Dendro",
+  "Light of Foliar Incision",
+  "Gilded Dreams",
+  "Maîtrise élémentaire sabliers, Coupe DGT Dendro, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Neuvillette": [
+  "DPS principal",
+  "Tome of the Eternal Flow",
+  "Marechaussee Hunter",
+  "PV% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Nicole": [
+  "Support / utilitaire",
+  "A Thousand Floating Dreams",
+  "Scroll of the Hero of Cinder City",
+  "Maîtrise élémentaire ou Recharge, Coupe Élémentaire, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Nilou": [
+  "Support Éclosion",
+  "Key of Khaj-Nisut",
+  "Tenacity of the Millelith",
+  "PV% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Ningguang": [
+  "DPS / Sub-DPS Géo",
+  "Lost Prayer to the Sacred Winds",
+  "Nighttime Whispers in the Echoing Woods",
+  "ATQ% sabliers, Coupe DGT Géo, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Noelle": [
+  "DPS / bouclier Géo",
+  "Redhorn Stonethresher",
+  "Marechaussee Hunter",
+  "DÉF% sabliers, Coupe DGT Géo, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Nomade": [
+  "DPS principal",
+  "Tulaytullah's Remembrance",
+  "Desert Pavilion Chronicle",
+  "ATQ% sabliers, Coupe DGT Anemo, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Odette": [
+  "Support / soigneuse",
+  "Favonius Sword",
+  "Ocean-Hued Clam",
+  "PV% sabliers et coupe, Couronne Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Ororon": [
+  "Sub-DPS Électrocution",
+  "Elegy for the End",
+  "Scroll of the Hero of Cinder City",
+  "ATQ% ou Recharge sabliers, Coupe DGT Électro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Prune": [
+  "Sub-DPS / réactions",
+  "Sacrificial Fragments",
+  "Gilded Dreams",
+  "Maîtrise élémentaire sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Qiqi": [
+  "Soigneuse Cryo",
+  "Sacrificial Sword",
+  "Ocean-Hued Clam",
+  "ATQ% sabliers et coupe, Couronne Bonus de soin",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Razor": [
+  "DPS Physique / Électro",
+  "Wolf's Gravestone",
+  "Pale Flame",
+  "ATQ% sabliers, Coupe DGT Physiques, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Rosalia": [
+  "Sub-DPS / buffer Taux Crit",
+  "Favonius Lance",
+  "Noblesse Oblige",
+  "Sabliers Recharge ou ATQ%, Coupe DGT Cryo, Couronne Taux Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Sangonomiya Kokomi": [
+  "Soigneuse / application Hydro",
+  "Everlasting Moonglow",
+  "Ocean-Hued Clam",
+  "PV% sabliers, Coupe DGT Hydro ou PV%, Couronne Bonus de soin",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Sayu": [
+  "Soigneuse / support Anémo",
+  "Favonius Greatsword",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire ou Recharge, Maîtrise coupe, Bonus de soin",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Sethos": [
+  "DPS principal Électro",
+  "Hunter's Path",
+  "Wanderer's Troupe",
+  "Maîtrise élémentaire sabliers, Coupe DGT Électro, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Shenhe": [
+  "Buffer Cryo",
+  "Calamity Queller",
+  "Noblesse Oblige",
+  "ATQ% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Shikanoin Heizou": [
+  "DPS / driver Anémo",
+  "Skyward Atlas",
+  "Viridescent Venerer",
+  "ATQ% sabliers, Coupe DGT Anémo, Couronne Crit",
+  "Compétence, Attaque normale, Ultime"
+ ],
+ "Shogun Raiden": [
+  "Support énergie / DPS",
+  "Engulfing Lightning",
+  "Emblem of Severed Fate",
+  "Sabliers Recharge, Coupe DGT Electro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Sigewinne": [
+  "Soigneuse / buffer compétence",
+  "Silvershower Heartstrings",
+  "Song of Days Past",
+  "PV% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Skirk": [
+  "DPS principal Cryo",
+  "Mistsplitter Reforged",
+  "Blizzard Strayer",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Sucrose": [
+  "Support réactions",
+  "Sacrificial Fragments",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Tartaglia": [
+  "DPS / applicateur Hydro",
+  "Polar Star",
+  "Nymph's Dream",
+  "ATQ% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Thomas": [
+  "Bouclier / Bourgeonnement",
+  "Kitain Cross Spear",
+  "Flower of Paradise Lost",
+  "Maîtrise élémentaire (ou PV% bouclier) sur sabliers, coupe et couronne",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Tighnari": [
+  "DPS principal",
+  "Hunter's Path",
+  "Gilded Dreams",
+  "Maîtrise élémentaire sabliers et coupe, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Valeriy": [
+  "DPS / Sub-DPS",
+  "Primordial Jade Winged-Spear",
+  "Gladiator's Finale",
+  "ATQ% sabliers, Coupe DGT Élémentaires, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Varesa": [
+  "DPS Plongée Électro",
+  "Vivid Notions",
+  "Long Night's Oath",
+  "ATQ% sabliers, Coupe DGT Électro, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Varka": [
+  "DPS principal Anémo",
+  "Wolf's Gravestone",
+  "Desert Pavilion Chronicle",
+  "ATQ% sabliers, Coupe DGT Anémo, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Venti": [
+  "Support / regroupement",
+  "Elegy for the End",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire (ou Recharge selon l'équipe)",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Vesna": [
+  "Support / réactions",
+  "Favonius Warbow",
+  "Scroll of the Hero of Cinder City",
+  "Sabliers Recharge, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Vodyanitsa": [
+  "Support / Sub-DPS Hydro",
+  "Sacrificial Sword",
+  "Golden Troupe",
+  "PV% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Voyageur": [
+  "Support / Sub-DPS polyvalent",
+  "Favonius Sword",
+  "Deepwood Memories",
+  "Sabliers Recharge, Coupe DGT Élémentaires, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Wriothesley": [
+  "DPS principal Cryo",
+  "Cashflow Supervision",
+  "Marechaussee Hunter",
+  "ATQ% sabliers, Coupe DGT Cryo, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Xiangling": [
+  "Sub-DPS",
+  "The Catch",
+  "Emblem of Severed Fate",
+  "Sabliers Recharge, Coupe DGT Pyro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Xianyun": [
+  "Soigneuse / support Plongée",
+  "Crane's Echoing Call",
+  "Viridescent Venerer",
+  "ATQ% sur sabliers, coupe et couronne",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Xiao": [
+  "DPS principal",
+  "Primordial Jade Winged-Spear",
+  "Vermillion Hereafter",
+  "ATQ% sabliers, Coupe DGT Anemo, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Xilonen": [
+  "Support / soigneuse Géo",
+  "Peak Patrol Song",
+  "Scroll of the Hero of Cinder City",
+  "DÉF% sabliers et coupe, Couronne Bonus de soin ou DÉF%",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Xingqiu": [
+  "Sub-DPS Hydro",
+  "Sacrificial Sword",
+  "Emblem of Severed Fate",
+  "Sabliers Recharge, Coupe DGT Hydro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Xinyan": [
+  "Sub-DPS Physique / bouclier",
+  "Redhorn Stonethresher",
+  "Pale Flame",
+  "ATQ% sabliers, Coupe DGT Physiques, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Yae Miko": [
+  "Sub-DPS Electro",
+  "Kagura's Verity",
+  "Gilded Dreams",
+  "Maîtrise élémentaire sabliers et coupe, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Yanfei": [
+  "DPS principal Pyro",
+  "Lost Prayer to the Sacred Winds",
+  "Crimson Witch of Flames",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Attaque normale, Ultime, Compétence"
+ ],
+ "Yaoyao": [
+  "Soigneuse Dendro",
+  "Favonius Lance",
+  "Deepwood Memories",
+  "PV% sabliers et coupe, Couronne Bonus de soin",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Yelan": [
+  "Sub-DPS Hydro",
+  "Aqua Simulacra",
+  "Emblem of Severed Fate",
+  "PV% sabliers, Coupe DGT Hydro, Couronne Crit",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Yoimiya": [
+  "DPS principal",
+  "Thundering Pulse",
+  "Shimenawa's Reminiscence",
+  "ATQ% sabliers, Coupe DGT Pyro, Couronne Crit",
+  "Attaque normale, Compétence, Ultime"
+ ],
+ "Yumemizuki Mizuki": [
+  "Driver dispersion / soigneuse Anémo",
+  "Sunny Morning Sleep-In",
+  "Viridescent Venerer",
+  "Maîtrise élémentaire sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Yun Jin": [
+  "Buffer Attaque normale",
+  "Favonius Lance",
+  "Husk of Opulent Dreams",
+  "DÉF% ou Recharge sabliers, DÉF% coupe et couronne",
+  "Ultime, Compétence, Attaque normale"
+ ],
+ "Zhongli": [
+  "Bouclier / support",
+  "Black Tassel",
+  "Tenacity of the Millelith",
+  "PV% sur sabliers, coupe et couronne",
+  "Compétence, Ultime, Attaque normale"
+ ],
+ "Zibai": [
+  "DPS / Sub-DPS",
+  "Mistsplitter Reforged",
+  "Golden Troupe",
+  "ATQ% sabliers, Coupe DGT Élémentaires, Couronne Crit",
+  "Compétence, Ultime, Attaque normale"
+ ]
+}

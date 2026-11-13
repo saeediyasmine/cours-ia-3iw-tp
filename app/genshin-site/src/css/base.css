@@ -1,0 +1,25 @@
+/* BASE : reset léger, typographie, accessibilité. Aucun composant ici. */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; color: var(--text); font: 400 16px/1.65 var(--font-body);
+  background:
+    radial-gradient(1100px 560px at 85% -8%, rgba(211, 188, 142, .09), transparent 60%),
+    radial-gradient(900px 500px at -10% 25%, rgba(61, 141, 240, .07), transparent 60%),
+    var(--bg);
+}
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-title); font-weight: 400; line-height: 1.15; color: var(--cream); }
+p { margin: 0 0 .75rem; }
+a { color: var(--gold); }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--gold); color: var(--ink); }
+.skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .6rem 1rem; border-radius: var(--radius-s); background: var(--gold); color: var(--ink); font-weight: 700; }
+.skip-link:focus { top: 1rem; }
+[hidden] { display: none !important; } /* l'attribut hidden doit toujours gagner */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
