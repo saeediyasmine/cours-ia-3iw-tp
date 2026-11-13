@@ -30,7 +30,7 @@ POUR LES REQUÊTES CLASSIQUES (un seul personnage demandé) :
 - Réponds en 2 à 5 lignes maximum en te basant sur sa fiche.`;
 const routerState = { lastTeam: [], lastMain: null };
 
-// Mémorise le dernier personnage cité, pour comprendre "son build"
+// Mémorise le dernier personnage cité
 let lastFound = [];
 
 function findCharacters(question) {
@@ -43,7 +43,7 @@ function findCharacters(question) {
   return lastFound;
 }
 
-// Fiche compacte : on ne garde que l'utile (pas les images)
+// Fiche compacte
 function ficheFor(p, question) {
   const n = norm(question);
   const wantBuild = /build|arme|artefact|\bset\b|stat|talent|stuff/.test(n);
@@ -70,12 +70,12 @@ function buildContext(question) {
   return `${SYSTEM}\n\nFICHES :\n${JSON.stringify(parts.map((x) => x.f))}`;
 }
 
-// ---------- Filtre hors sujet ----------
+// Filtre hors sujet
 const plain = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
   .replace(/[^a-z0-9]+/g, " ").trim();
 const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-// Tout ce que le site connaît : personnages, armes, sets d'artéfacts, livres
+// Toute les infos sur le site
 const KNOWN_NAMES = new Set();
 for (const p of PERSOS) for (const n of [p.nom, p.en, ...p.nom.split(" ")]) if (plain(n).length > 3) KNOWN_NAMES.add(plain(n));
 for (const a of ARMES) if (plain(a.nom).length > 3) KNOWN_NAMES.add(plain(a.nom));
@@ -104,12 +104,11 @@ const GREETING_REPLY = "Salut, voyageur ! Pose-moi une question sur un personnag
 function checkTopic(question) {
   const q = plain(question);
   if (TOPIC_RE.test(q)) return "ok";
-  if (lastFound.length && FOLLOW_UP_RE.test(q)) return "ok"; // "et son build ?"
+  if (lastFound.length && FOLLOW_UP_RE.test(q)) return "ok";
   if (GREETING_RE.test(q) && q.split(" ").length <= 4) return "greeting";
   return "off";
 }
 
-// Mets le chemin de ton image (ex. "src/assets/paimon.png") pour remplacer la mascotte dessinée
 const MASCOT_IMG = "";
 
 const MASCOT_SVG = `
@@ -127,7 +126,6 @@ const MASCOT_SVG = `
   <ellipse cx="35" cy="62" rx="4" ry="2.5" fill="#ffb6c1" opacity=".7"/><ellipse cx="65" cy="62" rx="4" ry="2.5" fill="#ffb6c1" opacity=".7"/>
 </svg>`;
 
-// Mini rendu Markdown sûr (gras, listes) : le texte est échappé avant tout
 function renderMarkdown(text) {
   const esc = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const lines = esc.split("\n");
@@ -173,7 +171,7 @@ export function initAssistant() {
 
   document.body.append(panel, hint, mascot);
 
-    // Elle regarde et se penche vers la souris
+  // Effet souris
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let pointer = null, ticking = false;
   function lookAtPointer() {
@@ -183,14 +181,14 @@ export function initAssistant() {
     const dx = pointer.x - (r.left + r.width / 2);
     const dy = pointer.y - (r.top + r.height / 2);
     const dist = Math.hypot(dx, dy) || 1;
-    const k = Math.min(dist / 250, 1);          // plus la souris est loin, plus elle regarde franchement
+    const k = Math.min(dist / 250, 1);          
     const ux = dx / dist, uy = dy / dist;
-    mascot.style.setProperty("--ex", (ux * 3 * k).toFixed(2));   // pupilles (unités du SVG)
+    mascot.style.setProperty("--ex", (ux * 3 * k).toFixed(2));   
     mascot.style.setProperty("--ey", (uy * 2.5 * k).toFixed(2));
-    mascot.style.setProperty("--lx", `${(ux * 5 * k).toFixed(1)}px`); // le corps se décale
+    mascot.style.setProperty("--lx", `${(ux * 5 * k).toFixed(1)}px`);
     mascot.style.setProperty("--ly", `${(uy * 3 * k).toFixed(1)}px`);
     mascot.style.setProperty("--rot", `${(ux * 8 * k).toFixed(1)}deg`);
-    mascot.style.setProperty("--flip", dx < -40 ? "-1" : "1");   // se retourne si la souris passe à gauche
+    mascot.style.setProperty("--flip", dx < -40 ? "-1" : "1");   
   }
   if (!reduceMotion) {
     document.addEventListener("pointermove", (e) => {
@@ -234,7 +232,7 @@ export function initAssistant() {
   panel.querySelector(".chat-panel__close").addEventListener("click", () => setOpen(false));
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) setOpen(false); });
 
-  // Petite bulle d'invitation, une seule fois
+  // Petite bulle d'invitation
   setTimeout(() => { if (panel.hidden) hint.classList.add("is-visible"); }, 2500);
   setTimeout(() => hint.classList.remove("is-visible"), 8000);
 
@@ -243,7 +241,6 @@ export function initAssistant() {
     const question = input.value.trim();
     if (!question) return;
 
-        // Fiche personnage : générée par le code, pas par le LLM
     if (/\bfiche\b/.test(plain(question))) {
       const p = mentionedCharacters(question, PERSOS)[0] ?? PERSOS.find((c) => c.nom === routerState.lastMain);
       input.value = "";
@@ -261,7 +258,6 @@ export function initAssistant() {
       return;
     }
 
-    // Équipes et réactions : calculées par le code (answer.js), jamais devinées par le LLM
     const computed = routeQuestion(question, PERSOS, routerState);
     if (computed) {
       unlockSound();
@@ -290,7 +286,7 @@ export function initAssistant() {
 
     addMessage("user", question);
     history.push({ role: "user", content: question });
-    const messages = [{ role: "system", content: buildContext(question) }, ...history.slice(-6)]; // 6 derniers messages : le contexte du petit modèle est limité
+    const messages = [{ role: "system", content: buildContext(question) }, ...history.slice(-6)]; 
     const bubble = addMessage("bot", "…");
     let text = "";
 

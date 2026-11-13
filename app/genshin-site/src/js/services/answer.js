@@ -1,16 +1,12 @@
-// ANSWER : aiguillage des questions. Les équipes et les réactions sont calculées par le CODE (teams.js) ;
-// le LLM garde tout le reste (builds, farm, conversation). Renvoie du texte, ou null = "laisse le LLM répondre".
 import { analyzeTeam, completeTeam, suggestTeams, bestTeamsFrom, isNamed } from "./teams.js";
 
 const plain = (s) => String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-const hasWord = (q, w) => ` ${q} `.includes(` ${w} `);   // mot entier : "ayato" ne matche pas "ayatotal"
+const hasWord = (q, w) => ` ${q} `.includes(` ${w} `);
 
-// Intentions repérées dans la question (texte sans accents)
 const WANT_TEAMS = /equipe|team|compo|synergie|avec qui|jouer avec|partenaire|remplac/;
 const WANT_COMPLETE = /manque|\b4e\b|4 eme|quatrieme|complet|dernier perso|dernier membre|il me faut|ajouter|ajout/;
 const HAVE = /\bsi j ai\b|\bj ai\b|\bje possede\b|\bje n ai que\b|\bje n ai\b/;
 
-// Distance d'édition : "alaitham" est à 1 faute de "alhaitham"
 function lev(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
   for (let j = 1; j <= b.length; j++) d[0][j] = j;
@@ -19,14 +15,13 @@ function lev(a, b) {
   return d[a.length][b.length];
 }
 
-/** Personnages cités dans la question, dans l'ordre où ils apparaissent. Nom complet d'abord, puis prénom s'il est sans ambiguïté. */
 export function mentionedCharacters(question, characters, max = 12) {
   const q = plain(question), found = new Map();
   for (const p of characters) {
     const hit = [p.nom, p.en].filter(Boolean).map(plain).map((k) => ({ k, i: ` ${q} `.indexOf(` ${k} `) })).find((x) => x.i >= 0);
     if (hit) found.set(p.nom, { p, i: hit.i });
   }
-  // Un seul mot du nom ("ayaka", "skirk") : accepté seulement s'il désigne UN personnage
+
   const tokens = new Map();
   for (const p of characters) for (const t of plain(p.nom).split(" ")) if (t.length > 3) tokens.set(t, [...(tokens.get(t) ?? []), p]);
   for (const [t, list] of tokens) {
@@ -42,7 +37,6 @@ export function mentionedCharacters(question, characters, max = 12) {
   return [...found.values()].sort((a, b) => a.i - b.i).map((x) => x.p).slice(0, max);
 }
 
-// ---------- Mise en forme (texte simple, lu par le mini rendu Markdown de l'assistant) ----------
 const joinOr = (list, empty) => (list.length ? list.join(", ") : empty);
 const NOTE = "Suggestions calculées d'après les éléments et les rôles connus du site, pas un classement officiel.";
 const reactionsText = (a) => a.reactions.length
@@ -86,9 +80,7 @@ function ownedReply(names, characters) {
 }
 
 /**
- * Aiguille la question. "state" mémorise la dernière équipe et le dernier personnage pour comprendre
- * des suites comme "il manque un personnage" ou "et son équipe ?".
- * @returns {string|null} réponse calculée, ou null pour laisser le LLM répondre
+ * @returns {string|null} réponse calculée ou null pour laisser le LLM répondre
  */
 
 const CHOICE = /\bentre\b|lequel|laquelle|qui dois|que prendre|\bpull\b/;
@@ -112,7 +104,7 @@ export function routeQuestion(question, characters, state = { lastTeam: [], last
     if (reply) return reply;
   }
 
-  if (names.length >= 5 && (teams || have)) {            // "j'ai A B C D E, quelle équipe ?"
+  if (names.length >= 5 && (teams || have)) {
     state.lastTeam = [];
     return ownedReply(names.map((p) => p.nom), characters);
   }
@@ -126,7 +118,7 @@ export function routeQuestion(question, characters, state = { lastTeam: [], last
     if (teams) { state.lastTeam = [names[0].nom]; return suggestReply(names[0].nom, characters); }
     return null;
   }
-  if (!names.length && q.split(" ").length <= 10) {      // suites sans nom : "il manque un personnage", "et son équipe ?"
+  if (!names.length && q.split(" ").length <= 10) {
     if (complete && state.lastTeam.length >= 1 && state.lastTeam.length <= 3) return completeReply(state.lastTeam, characters);
     if (teams && state.lastMain && /\b(son|sa|ses|lui|elle|il)\b/.test(q)) return suggestReply(state.lastMain, characters);
   }

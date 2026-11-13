@@ -101,7 +101,7 @@
   <script type="module" src="src/js/main.js"></script>
   <noscript><p class="alert">JavaScript est désactivé : le site ne peut pas afficher les données.</p></noscript>
   <script>
-    // Filet de sécurité : si les modules n'ont pas démarré (ouverture par double-clic, mauvais dossier...), on l'explique.
+    // Filet de sécurité si données pas chargées
     window.addEventListener("load", () => setTimeout(() => {
       if (document.body.dataset.ready) return;
       const box = document.createElement("p");

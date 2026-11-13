@@ -1,7 +1,6 @@
-// ICONS : icônes SVG dessinées à la main (viewBox 24x24). currentColor = couleur du texte autour.
 const STROKE = 'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"';
 const PATHS = {
-  // Éléments
+
   Pyro: '<path fill="currentColor" d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-4 3-7 1 1 2 2 2 4 2-2 1-6 1-9z"/>',
   Hydro: '<path fill="currentColor" d="M12 2C9 7 5 10.5 5 14.5a7 7 0 0 0 14 0C19 10.5 15 7 12 2z"/>',
   Anemo: `<path ${STROKE} d="M4 9h10a3 3 0 1 0-3-3M3 14h14a3 3 0 1 1-3 3M6 19h6"/>`,
@@ -19,6 +18,6 @@ const PATHS = {
   Livre: `<path ${STROKE} d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5"/>`,
   Artefact: `<path ${STROKE} d="M12 2l8 5v10l-8 5-8-5V7z"/><path ${STROKE} d="M12 2v20M4 7l16 10"/>`
 };
-// Fabrique le <svg> complet d'une icône
+
 export const icon = (name, size = 24) =>
   `<svg class="icon" viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true">${PATHS[name] ?? ""}</svg>`;

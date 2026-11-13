@@ -1,7 +1,6 @@
-// SERVICE LLM : appelle Ollama en local.
 const OLLAMA_URL = "http://localhost:11434/api/chat";
 const MODEL = "qwen2.5:3b";
-// Appelle onToken(texte) à chaque morceau reçu, renvoie la réponse complète.
+
 export async function askLLM(messages, onToken, signal) {
   const res = await fetch(OLLAMA_URL, {
     method: "POST",

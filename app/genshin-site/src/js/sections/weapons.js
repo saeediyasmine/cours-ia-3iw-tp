@@ -1,4 +1,3 @@
-// SECTION ARMES : recherche + filtres type et rareté, affichage par paliers.
 import { ARMES } from "../../data/data.js";
 import { $, debounce, includesText, countLabel, fillSelect, parseRarity } from "../utils.js";
 import { PAGE_ROWS, ALL_TYPES, ALL_RARITIES, RARITY_LABELS } from "../config.js";

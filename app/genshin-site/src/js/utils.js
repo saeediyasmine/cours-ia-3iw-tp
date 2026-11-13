@@ -22,13 +22,10 @@ export const countLabel = (shown, total, noun) => `${shown} sur ${total} ${noun}
 // "5 étoiles" devient 5 ; renvoie null pour l'option "Toutes raretés"
 export const parseRarity = (label) => (/^\d/.test(label) ? Number(label[0]) : null);
 
-// Remplit un <select> : première option = "tout", puis les valeurs
 export function fillSelect(select, values, allLabel) {
   select.innerHTML = [allLabel, ...values].map((v) => `<option>${esc(v)}</option>`).join("");
 }
 
-// Si une image distante ne charge pas : on essaie la source suivante (data-fallback, séparées par "|"),
-// et quand il n'en reste plus on retire l'image (le fond et l'initiale prennent alors le relais).
 export function hideBrokenImages() {
   document.addEventListener("error", (e) => {
     const img = e.target;
@@ -43,9 +40,9 @@ export function playDone() {
   const ctx = new AudioContext();                    // moteur audio du navigateur
   const osc = ctx.createOscillator();                // génère une note
   const gain = ctx.createGain();                     // règle le volume
-  osc.type = "sine";                                 // son doux
+  osc.type = "sine";                                 // son 
   osc.frequency.setValueAtTime(880, ctx.currentTime);                     // note de départ
-  osc.frequency.exponentialRampToValueAtTime(1320, ctx.currentTime + 0.12); // monte vite
+  osc.frequency.exponentialRampToValueAtTime(1320, ctx.currentTime + 0.12); 
   gain.gain.setValueAtTime(0.15, ctx.currentTime);                        // volume discret
   gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.35);  // s'éteint doucement
   osc.connect(gain).connect(ctx.destination);        // branche vers les haut-parleurs

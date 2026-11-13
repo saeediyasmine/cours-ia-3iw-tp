@@ -1,4 +1,3 @@
-// SECTION PERSONNAGES : filtres + grille + ouverture de la fiche.
 import { PERSOS } from "../../data/data.js";
 import { $, debounce, includesText, countLabel, fillSelect, parseRarity } from "../utils.js";
 import { PAGE_ROWS, SORT_OPTIONS, ELEMENT_LABELS, ALL_WEAPONS, ALL_RARITIES, RARITY_LABELS, elementLabel } from "../config.js";
@@ -7,8 +6,6 @@ import { characterCard } from "../components/cards.js";
 import { openCharacter } from "../components/dialog.js";
 import { createPager } from "../components/pager.js";
 
-// État des filtres : la grille est toujours un calcul à partir de cet objet
-// Chaque tri est une fonction de comparaison (a avant b si le résultat est négatif)
 const byName = (a, b) => a.nom.localeCompare(b.nom, "fr");
 const SORTERS = {
   [SORT_OPTIONS[0]]: byName,
@@ -26,7 +23,7 @@ function render() {
     (!rarity || p.rarete === rarity) &&
     includesText(p.nom, state.query)).sort(SORTERS[state.sort]);
   ui.count.textContent = countLabel(list.length, PERSOS.length, "personnages");
-  ui.pager.setItems(list); // le pager dessine seulement le premier palier
+  ui.pager.setItems(list); 
 }
 
 function renderChips() {
@@ -36,7 +33,6 @@ function renderChips() {
     Object.keys(ELEMENT_LABELS).map((el) => chip(el, elementLabel(el), icon(el))).join("");
 }
 
-// Appelée aussi par l'accueil (clic sur un élément)
 export function setElementFilter(element) { state.element = element; renderChips(); render(); }
 
 export function initCharacters() {

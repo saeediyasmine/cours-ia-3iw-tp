@@ -1,4 +1,3 @@
-// SECTION ARTEFACTS : recherche par nom de set, affichage par paliers.
 import { ARTEFACTS } from "../../data/data.js";
 import { $, debounce, includesText, countLabel } from "../utils.js";
 import { PAGE_ROWS } from "../config.js";

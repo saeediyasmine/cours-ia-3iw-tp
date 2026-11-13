@@ -1,4 +1,3 @@
-// FICHE PERSONNAGE : générée par le code à partir de data.js (aucune invention du LLM).
 import { ARMES, ARTEFACTS, LIVRES } from "../../data/data.js";
 import { suggestTeams } from "./teams.js";
 import { icon } from "../icons.js";
@@ -13,7 +12,6 @@ const img = (list = [], cls = "") => list.length && list[0]
        onerror="const a=JSON.parse(this.dataset.alt||'[]');if(a.length){this.dataset.alt=JSON.stringify(a.slice(1));this.src=a[0]}else{this.style.display='none'}">`
   : `<div class="${cls} sheet__img-fallback" style="background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; font-size: 12px; color: #888;">Pas d'image</div>`;
 
-// "Compétence, Ultime, Attaque normale" -> [{rang, nom}] avec le nom réel de l'aptitude
 function talentOrder(p) {
   const slots = { "attaque normale": 0, competence: 1, ultime: 2 };
   return (p.build?.talents ?? "").split(",").map((t, i) => {
@@ -23,7 +21,6 @@ function talentOrder(p) {
   }).filter((t) => t.type);
 }
 
-// "Furina (Hydro)" -> Furina
 const byName = (label, characters) => characters.find((c) => label.startsWith(`${c.nom} (`));
 
 function teamBlock(list, label, characters, main) {

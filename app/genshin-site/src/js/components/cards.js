@@ -1,17 +1,14 @@
-// CARDS : fonctions qui transforment un objet de données en HTML. Aucune logique de filtre ici.
 import { esc, stars } from "../utils.js";
 import { icon } from "../icons.js";
 import { elementClass, elementLabel } from "../config.js";
 
-// Balise <img> : lazy, avec une liste d'URL (la première, puis les secours si elle échoue).
-// referrerpolicy="no-referrer" évite que certains serveurs d'images bloquent les demandes venant d'un autre site.
 export const picture = (urls = [], alt = "") => {
   if (!urls.length) return "";
   const [first, ...rest] = urls;
   return `<img src="${esc(first)}" alt="${esc(alt)}" loading="lazy" decoding="async" referrerpolicy="no-referrer"${rest.length ? ` data-fallback="${esc(rest.join("|"))}"` : ""}>`;
 };
 
-// Tuile d'un personnage (cliquable : ouvre la fiche)
+// Tuile d'un personnage
 export const characterCard = (p) => `
   <button type="button" class="tile r${p.rarete} ${elementClass(p.element)}" data-name="${esc(p.nom)}">
     <span class="tile__art">
@@ -23,7 +20,6 @@ export const characterCard = (p) => `
     <span class="tile__name">${esc(p.nom)}</span>
   </button>`;
 
-// Texte tronqué (3 lignes) avec un bouton "Voir plus" si "long" est vrai. Le comportement est dans expand.js.
 export const expandable = (html, long) => `
   <div class="expandable">
     <div class="expandable__text">${html}</div>
